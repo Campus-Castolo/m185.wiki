@@ -34,12 +34,4 @@ Die Datensicherheitslösungen von Trellix schützen sensible Informationen mit e
 
 Trellix bietet proaktiven Schutz für Multi-Cloud- und lokale Umgebungen. Die Lösungen gewährleisten umfassende Transparenz und flexible Skalierungsmöglichkeiten, um das Wachstum von Unternehmen zu unterstützen. 
 
-Diese Hauptlösungen von Trellix bieten einen umfassenden Schutz für verschiedene Bereiche der IT-Infrastruktur und unterstützen Unternehmen dabei, ihre Sicherheitslage zu stärken und sich gegen aktuelle sowie zukünftige Cyberbedrohungen zu wappnen. 
-
-Evaluieren Sie den Leistungsumfang Lösungen. Teilweise müssen Sie sich registrieren, um spezifischere Informationen zu erhalten. ACHTUNG Registrieren Sie sich NICHT, falls der Sales Sie kontaktieren möchte, wie z.B. bei Trellix. 
-
-# Splunk
-## Beschreibung Leistungsumfang - Splunk
-Beschreibe die Leistung des Produktes
-## Evaluieren Leistungsumfang - Splunk
-Evaluieren Sie den Leistungsumfang Lösungen. Teilweise müssen Sie sich registrieren, um spezifischere Informationen zu erhalten. ACHTUNG Registrieren Sie sich NICHT, falls der Sales Sie kontaktieren möchte, wie z.B. bei Trellix. 
+Diese Hauptlösungen von Trellix bieten einen umfassenden Schutz für verschiedene Bereiche der IT-Infrastruktur und unterstützen Unternehmen dabei, ihre Sicherheitslage zu stärken und sich gegen aktuelle sowie zukünftige Cyberbedrohungen zu wappnen.  
